@@ -6,8 +6,8 @@ Desenvolvido por Yasmin de Oliveira Heinze (yasminoliveiraheinze@hotmail.com) so
 # Sumário
 1.  [Referências](https://gitlab.com/redes2018/YasminHeinze/wikis/pesquisas)
 
-2.  [Proposta](https://gitlab.com/redes2018/YasminHeinze/wikis/Semin%C3%A1rio-1)
+2.  [Proposta](https://github.com/yasminheinze/HiveBR/wiki/Proposta)
 
-3.  [Artigo](https://gitlab.com/redes2018/YasminHeinze/wikis/seminario-2)
+3.  [Artigo](https://gitlab.com/)
 
-4.  [Seminário Final](https://gitlab.com/redes2018/YasminHeinze/wikis/semin%C3%A1rio-final)
+4.  [Seminário Final](https://gitlab)
